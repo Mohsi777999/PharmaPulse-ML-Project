@@ -13,6 +13,7 @@
 | Mohsin Ali | Project Member | [@Mohsi777999](https://github.com/Mohsi777999) |
 | Rafay Raza | Project Member | [@rafayraza-nextgen](https://github.com/rafayraza-nextgen) |
 | M.Owais    | Project Member | [@rafayraza-nextgen](https://github.com/rafayraza-nextgen) |
+| Mirza Haider| Project Member | [@rafayraza-nextgen](https://github.com/rafayraza-nextgen) |
 
 ---
 
