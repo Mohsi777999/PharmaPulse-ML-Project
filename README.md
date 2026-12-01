@@ -10,8 +10,9 @@
 
 | Name | Role | GitHub |
 |---|---|---|
-| Mohsin Ali | Project Developer | [@Mohsi777999](https://github.com/Mohsi777999) |
-| Rafay Raza | Project Collaborator | [@friendusername](https://github.com/friendusername) |
+| Mohsin Ali | Project Member | [@Mohsi777999](https://github.com/Mohsi777999) |
+| Rafay Raza | Project Member | [@rafayraza-nextgen](https://github.com/rafayraza-nextgen) |
+| M.Owais    | Project Member | [@rafayraza-nextgen](https://github.com/rafayraza-nextgen) |
 
 ---
 
