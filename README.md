@@ -1,3 +1,5 @@
+Project Report File is "PharmaPulse_Project_Report"
+
 # PharmaPulse — ML-Powered Pharmacy Demand & Risk Intelligence System
 
 **Coursework Project Type:** CCA — Artificial Intelligence / Machine Learning  
