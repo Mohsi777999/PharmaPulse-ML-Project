@@ -1,4 +1,4 @@
-Project Report File is "PharmaPulse_Project_Report"
+Project Report File is "PharmaPulse_Project_Report.docx"
 
 # PharmaPulse — ML-Powered Pharmacy Demand & Risk Intelligence System
 
